@@ -6,14 +6,14 @@ Jeu entre amis pour Windows, version d'essai. Un joueur cache un petit objet, le
 
 1. Extrais le zip, puis double-clique sur `CacheCache.exe`. Rien à installer.
 2. Si Windows affiche un avertissement : « Informations complémentaires », puis « Exécuter quand même ». Le jeu n'est pas signé.
-3. Tape l'adresse donnée par l'hôte, puis « Rejoindre ».
+3. Tape l'adresse qu'on t'a donnée, et le mot de passe s'il y en a un, puis « Rejoindre ».
 
 Tout le monde doit avoir la même version. Ce lien donne toujours la dernière.
 
 ## Notice complète
 
 ```text
-﻿CACHE-CACHE D'OBJETS (nom provisoire), version d'essai
+CACHE-CACHE D'OBJETS (nom provisoire), version d'essai
 
 Un joueur cache un petit objet. Les autres savent lequel chercher.
 Il est annoncé au début de la manche. Pour le revoir, il faut aller au
@@ -68,6 +68,9 @@ REJOINDRE
   Réseau privé entre amis (Tailscale par exemple) : l'adresse en 100. suffit.
   Par internet : l'hôte ouvre le port UDP 24545 de sa box vers son PC et
   donne son adresse publique. Ce cas n'a pas encore été essayé.
+  Serveur dédié : tape son adresse et le mot de passe qu'on t'a donnés. Rien
+  d'autre à installer. Le premier entré mène la partie : réglages, joueurs
+  simulés et lancement sont dans son menu Échap. S'il part, le suivant mène.
 
 
 TOUCHES (elles se changent dans « Options », « Touches »)
@@ -122,7 +125,6 @@ SI QUELQUE CHOSE NE VA PAS
   Confidentialité, Microphone, autoriser les applications de bureau.
   « Aucune réponse de l'hôte » : vérifier l'adresse, puis le pare-feu de l'hôte.
   « Impossible d'ouvrir le port » : une autre partie tourne déjà sur ce PC.
-
 ```
 
 Fait avec [Godot Engine](https://godotengine.org/license) (licence MIT). Polices Anton, Shrikhand et Barlow Semi Condensed, licence [OFL 1.1](https://openfontlicense.org).
