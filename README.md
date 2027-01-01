@@ -2,7 +2,7 @@
 
 Jeu entre amis pour Windows, version d'essai. Un joueur cache un petit objet, les autres le cherchent sans se faire repérer.
 
-## [Télécharger le jeu (290 Mo)](https://github.com/Julien-IA77/cache-cache/releases/latest/download/CacheCache-windows.zip)
+## [Télécharger le jeu (790 Mo)](https://github.com/Julien-IA77/cache-cache/releases/latest/download/CacheCache-windows.zip)
 
 1. Extrais le zip, puis double-clique sur `CacheCache.exe`. Rien à installer.
 2. Si Windows affiche un avertissement : « Informations complémentaires », puis « Exécuter quand même ». Le jeu n'est pas signé.
@@ -21,14 +21,25 @@ présentoir du salon. Quand tu l'as trouvé, clique dessus : toi seul le sais. V
 t'asseoir au salon pour prendre ton rang, l'air de rien. On peut aussi
 s'asseoir sans avoir trouvé, pour tromper les autres.
 
-Première vraie map : Le Dernier Verre, un bar avec mezzanine, cuisine,
-réserve, toilettes et ruelle. Les portes et les tiroirs s'ouvrent : on peut
-cacher l'objet dans un tiroir et le refermer. Certains petits objets se
-ramassent, se poussent et se lancent.
+Cinq maps, qui alternent d'une manche à l'autre :
+- Le Dernier Verre, un bar avec mezzanine, cuisine, réserve et ruelle ;
+- L'Atelier de Marcel, un garage avec une fosse, une menuiserie et une cour ;
+- Le Manoir des Quatre Horloges, avec sa bibliothèque à coursive, son salon chinois et un passage dérobé ;
+- L'École Buissonnière, avec sa classe, son labo de chimie, sa salle de projection et sa cour ;
+- Quai 13, un hangar du port la nuit, avec son conteneur, sa chambre froide, son ponton et une barque échouée.
+Pour n'en garder qu'une : réglage « Map » du menu Échap.
+On peut aussi jouer dans des maps faites par des joueurs, voir plus bas.
+Les portes et les tiroirs s'ouvrent : on peut cacher l'objet dans un tiroir
+et le refermer. Certains petits objets se ramassent, se poussent et se
+lancent.
 
 Mets le son : on entend les pas, les portes et les fauteuils des autres.
-Accroupi, on fait très peu de bruit. Les volumes sont dans « Options ».
+Un mur ou une porte fermée étouffe les bruits et les voix. Accroupi, on
+fait très peu de bruit. Les volumes sont dans « Options ».
 Ce que tu trouves ne sonne que chez toi.
+
+Si le jeu rame : Échap, « Options », « Qualité de l'image ». Tout le monde
+voit les mêmes objets, quelle que soit la qualité.
 
 Au menu, choisis ton animal et la couleur de son vêtement. On peut aussi en
 changer au salon : Échap, « Joueurs ». Une couleur par joueur.
@@ -67,10 +78,19 @@ REJOINDRE
   Même maison : l'adresse affichée suffit (elle commence souvent par 192.168).
   Réseau privé entre amis (Tailscale par exemple) : l'adresse en 100. suffit.
   Par internet : l'hôte ouvre le port UDP 24545 de sa box vers son PC et
-  donne son adresse publique. Ce cas n'a pas encore été essayé.
+  donne son adresse publique.
   Serveur dédié : tape son adresse et le mot de passe qu'on t'a donnés. Rien
   d'autre à installer. Le premier entré mène la partie : réglages, joueurs
   simulés et lancement sont dans son menu Échap. S'il part, le suivant mène.
+
+
+MAPS DE LA COMMUNAUTÉ
+  Une map est un seul fichier .json. Au menu : « Maps », « Ajouter une map ».
+  Le jeu la vérifie quelques secondes, et dit pourquoi s'il la refuse.
+  Puis héberge, Échap, « Maps », « Jouer ici ». Tes invités n'ont rien à
+  installer : ils la reçoivent de toi.
+  Pour en dessiner une : au menu, « Maps », « Créer une map ».
+  Mode d'emploi : dossier « creer-une-map », fichier CREER_UNE_MAP.txt.
 
 
 TOUCHES (elles se changent dans « Options », « Touches »)
@@ -78,7 +98,9 @@ TOUCHES (elles se changent dans « Options », « Touches »)
   Maj             courir
   Ctrl            s'accroupir
   Espace          sauter
-  1, 2, 3, 4      gestes : pointer, hausser les épaules, applaudir, fouiller
+  G               tenir : roue des gestes. Vise avec la souris, relâche. Pointer,
+                  applaudir, danser, rire, pied de nez, doigt d'honneur...
+  1, 2, 3, 4      raccourcis : pointer, hausser les épaules, applaudir, fouiller
   T               thermomètre : il dit si tu es près ou loin de l'objet
   V               tenir pour parler
   Clic gauche     poser l'objet, ou confirmer l'objet visé
@@ -86,7 +108,15 @@ TOUCHES (elles se changent dans « Options », « Touches »)
   F               c'est caché, laisser entrer les chercheurs
   E               ouvrir ou fermer, ramasser ou poser, s'asseoir, se lever
   Échap           menu et réglages
+                  « Me dégager » si tu restes coincé dans le décor
   F11             plein écran
+
+COMPTER LES POINTS
+  Chercheurs : 10 points au premier assis, puis 7, 5, 4, 3 et 2. Trouvé
+  mais pas assis à la fin : 1 point.
+  Celui qui cache, sur 10 : jusqu'à 6 points si on met longtemps à trouver,
+  jusqu'à 4 si peu de joueurs trouvent. Si personne ne trouve, zéro : cache
+  bien, mais pas trop. Le calcul est écrit sous le tableau des scores.
 
 TOURNER L'OBJET QUE L'ON CACHE
   Molette              tourner autour de l'axe choisi (Maj : finement)
@@ -101,6 +131,11 @@ ACCROCHER
   crochet, une patère ou un clou : regarde-le de près, le fantôme s'y enfile.
   Tourner l'objet change le trou ou la face. La montre passe aussi autour
   du goulot d'une bouteille.
+
+DÉPOSER DEDANS
+  Chaussures, pots, tasses, bocaux, chapeaux retournés, poches : regarde
+  dedans et tourne l'objet pour qu'il entre. Il doit dépasser un peu, sinon
+  le jeu refuse : « Trop au fond ».
 
 
 SE PARLER
