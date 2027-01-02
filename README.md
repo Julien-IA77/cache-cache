@@ -8,7 +8,7 @@ Jeu entre amis pour Windows, version d'essai. Un joueur cache un petit objet, le
 2. Si Windows affiche un avertissement : « Informations complémentaires », puis « Exécuter quand même ». Le jeu n'est pas signé.
 3. Tape l'adresse qu'on t'a donnée, et le mot de passe s'il y en a un, puis « Rejoindre ».
 
-Tout le monde doit avoir la même version. Ce lien donne toujours la dernière.
+Tout le monde doit avoir la même version. Ce lien donne toujours la dernière. Depuis la 0.6, le jeu propose aussi les mises à jour au menu, sans tout retélécharger.
 
 ## Notice complète
 
@@ -55,6 +55,14 @@ LANCER
   Windows peut afficher « Windows a protégé votre ordinateur », car le
   fichier n'est pas signé : « Informations complémentaires », puis
   « Exécuter quand même ».
+
+
+METTRE À JOUR
+  Au menu, le jeu regarde s'il existe une version plus récente. Si oui, un
+  ticket apparaît en haut à droite : « Mettre à jour ». Il ne télécharge que
+  ce qui change, puis redémarre tout seul. Tes réglages sont gardés.
+  Il lui faut environ 3 Go libres le temps de l'installation.
+  Rien n'est envoyé : le jeu lit seulement la page de téléchargement.
 
 
 ESSAYER SEUL, AVEC DES JOUEURS SIMULÉS
